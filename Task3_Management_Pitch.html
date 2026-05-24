@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JurisGuard — Senior Management Pitch</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, serif; background: #1a1a2e; color: #eee; }
+
+  .slide {
+    width: 960px; min-height: 540px;
+    margin: 32px auto;
+    background: #fff; color: #1a1a1a;
+    border-radius: 4px;
+    padding: 56px 64px;
+    position: relative;
+    page-break-after: always;
+  }
+
+  .slide-number {
+    position: absolute; top: 20px; right: 28px;
+    font-size: 11px; color: #999; font-family: 'Helvetica Neue', sans-serif;
+  }
+
+  .slide-label {
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    color: #7c3aed; font-family: 'Helvetica Neue', sans-serif;
+    margin-bottom: 16px;
+  }
+
+  h1 { font-size: 36px; font-weight: 400; line-height: 1.2; margin-bottom: 8px; color: #111; }
+  h2 { font-size: 26px; font-weight: 400; line-height: 1.3; margin-bottom: 20px; color: #111; }
+  h3 { font-size: 16px; font-weight: 600; margin-bottom: 8px; color: #222; }
+
+  .subtitle { font-size: 16px; color: #555; margin-bottom: 32px; }
+  .meta-line { font-size: 13px; color: #888; font-family: 'Helvetica Neue', sans-serif; }
+
+  p { font-size: 15px; line-height: 1.7; color: #333; margin-bottom: 16px; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 16px; }
+  .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 28px; margin-top: 16px; }
+
+  .card {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 24px;
+  }
+  .card.purple { border-left: 4px solid #7c3aed; }
+  .card.teal   { border-left: 4px solid #0d9488; }
+  .card.amber  { border-left: 4px solid #d97706; }
+  .card.red    { border-left: 4px solid #dc2626; }
+  .card.gray   { background: #f9fafb; }
+
+  .card h3 { font-size: 14px; }
+  .card p  { font-size: 13px; margin-bottom: 0; }
+
+  .stat { text-align: center; }
+  .stat .number { font-size: 36px; font-weight: 300; color: #7c3aed; }
+  .stat .label  { font-size: 12px; color: #666; margin-top: 4px; font-family: 'Helvetica Neue', sans-serif; }
+
+  .divider { border: none; border-top: 1px solid #e5e7eb; margin: 28px 0; }
+
+  .tag {
+    display: inline-block;
+    background: #ede9fe; color: #4c1d95;
+    font-size: 11px; padding: 3px 10px;
+    border-radius: 12px; margin-right: 6px; margin-bottom: 6px;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+
+  .accent-bar {
+    height: 4px; width: 48px;
+    background: #7c3aed;
+    margin-bottom: 24px;
+    border-radius: 2px;
+  }
+
+  .cover { background: #1a1a2e; color: #fff; }
+  .cover h1 { color: #fff; font-size: 42px; }
+  .cover .subtitle { color: #a5b4fc; }
+  .cover .meta-line { color: #6b7280; }
+  .cover .accent-bar { background: #a5b4fc; }
+
+  .footer {
+    position: absolute; bottom: 24px; left: 64px; right: 64px;
+    display: flex; justify-content: space-between;
+    font-size: 11px; color: #bbb; font-family: 'Helvetica Neue', sans-serif;
+    border-top: 1px solid #2d2d4a; padding-top: 12px;
+  }
+  .cover .footer { color: #4b5563; border-color: #2d2d4a; }
+
+  @media print {
+    body { background: white; }
+    .slide { margin: 0; border-radius: 0; box-shadow: none; page-break-after: always; }
+  }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: Cover -->
+<div class="slide cover">
+  <div class="slide-number" style="color:#6b7280">1 / 6</div>
+  <div style="margin-top: 60px;">
+    <div class="accent-bar"></div>
+    <div class="slide-label" style="color:#a5b4fc">Senior Management Presentation</div>
+    <h1>ArcLight JurisGuard</h1>
+    <p class="subtitle" style="font-size:20px">A jurisdiction-aware AML/KYC compliance engine<br>for cross-border financial institutions</p>
+  </div>
+  <div style="margin-top: 60px;">
+    <span class="tag" style="background:#1e1b4b; color:#a5b4fc">Reference entity: Standard Chartered Bank</span>
+    <span class="tag" style="background:#1e1b4b; color:#a5b4fc">Jurisdictions: US (BSA/FinCEN) + SG (MAS Notice 626)</span>
+    <span class="tag" style="background:#1e1b4b; color:#a5b4fc">Domain: AML / KYC</span>
+  </div>
+  <div class="footer">
+    <span>Luo Xinzhi · G2505990J · xinzhi001@e.ntu.edu.sg</span>
+    <span>MH6822 Regulatory Technology · Assignment 1</span>
+  </div>
+</div>
+
+<!-- SLIDE 2: Market problem -->
+<div class="slide">
+  <div class="slide-number">2 / 6</div>
+  <div class="accent-bar"></div>
+  <div class="slide-label">The Problem</div>
+  <h2>Regulatory rules change faster than compliance stacks</h2>
+
+  <div class="three-col" style="margin-top: 24px; margin-bottom: 32px;">
+    <div class="stat">
+      <div class="number">$947M</div>
+      <div class="label">Standard Chartered AML penalties, 2019 (US + UK regulators)</div>
+    </div>
+    <div class="stat">
+      <div class="number">S$2.5M</div>
+      <div class="label">MAS civil penalty, single wealth manager, May 2024</div>
+    </div>
+    <div class="stat">
+      <div class="number">1 July 2025</div>
+      <div class="label" style="font-size:11px;">MAS revised Notice 626 effective — PF scope added across sector</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="two-col">
+    <div>
+      <h3>What institutions do today</h3>
+      <p>Regulatory parameters are managed in policy documents, analyst training materials, and spreadsheet-based monitoring configurations. When a rule changes, the update must propagate manually across every component of the compliance stack — by someone, on a timeline that depends on internal escalation. There is no automatic way to identify which existing customers should be re-evaluated.</p>
+    </div>
+    <div>
+      <h3>What goes wrong</h3>
+      <p>The July 2025 MAS revision added proliferation financing to Notice 626. Any Singapore bank managing its AML rules manually had to find every affected customer record and update every affected monitoring parameter by hand — with no systematic audit trail demonstrating the update was complete. This is a structural compliance gap, not a process failure.</p>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 3: Why JurisGuard -->
+<div class="slide">
+  <div class="slide-number">3 / 6</div>
+  <div class="accent-bar"></div>
+  <div class="slide-label">The Solution</div>
+  <h2>Why this product is right for ArcLight</h2>
+
+  <div class="two-col">
+    <div>
+      <div class="card purple">
+        <h3>Target segment</h3>
+        <p>Mid-tier financial institutions with SGD 10–100 billion in assets operating across two or more jurisdictions. Too complex for manual management; too small to justify a bespoke internal build. Approximately 15–20 institutions in Singapore alone.</p>
+      </div>
+      <div class="card teal" style="margin-top:16px">
+        <h3>ArcLight's competence</h3>
+        <p>The founding team has first-hand compliance operations experience in MAS-regulated institutions. The product was designed by people who have read Notice 626 in practice, not just as a document. Core engineering capability is in API-level integration with Temenos, Finacle, and Mambu.</p>
+      </div>
+    </div>
+    <div>
+      <div class="card gray">
+        <h3>Market signal</h3>
+        <p style="margin-bottom:12px">MAS enforcement priorities for 2025–26 explicitly name AML/CFT controls as a primary focus. The FinCEN April 2026 NPRM, if finalised, will require US-facing institutions to substantially redesign their AML program structures. Each of these regulatory changes is a demand event for configuration-layer infrastructure.</p>
+        <h3>Revenue model</h3>
+        <p>SaaS annual licence plus professional services for deployment and rule update support. Year 3 ARR target: SGD 15 million. Singapore-headquartered; expansion to Hong Kong and Malaysia in year 4.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 4: What the tool does -->
+<div class="slide">
+  <div class="slide-number">4 / 6</div>
+  <div class="accent-bar"></div>
+  <div class="slide-label">Product Architecture</div>
+  <h2>What a spreadsheet cannot do</h2>
+
+  <p style="margin-bottom: 24px;">JurisGuard stores regulatory parameters as versioned configuration files, not as hard-coded logic. When a rule changes, the update propagates automatically to every downstream module — and the system identifies which existing customers must be re-evaluated under the new rule.</p>
+
+  <div class="three-col">
+    <div class="card purple">
+      <h3>Jurisdiction rule engine</h3>
+      <p>US and Singapore rule profiles maintained separately. Each parameter has an effective date, a version number, and a source document reference. Historical versions are retained indefinitely for examination reconstruction.</p>
+    </div>
+    <div class="card teal">
+      <h3>Compliance processing</h3>
+      <p>CDD, transaction monitoring, and screening applied against the correct jurisdiction profile per customer. SG-profile alerts include an MAS-compliant explainability summary for AI-driven decisions. US-profile alerts generate CTR/SAR formatted output.</p>
+    </div>
+    <div class="card amber">
+      <h3>Reporting and audit</h3>
+      <p>SAR filed via FinCEN BSA E-Filing for US customers. STR filed via MAS GoAML for Singapore customers. Complete tamper-evident audit log exportable for regulatory examination. COSMIC sharing eligibility flagged for SG alerts.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="two-col" style="margin-top: 0;">
+    <div>
+      <h3 style="margin-bottom:8px">Where automation is appropriate</h3>
+      <p style="font-size:13px">Threshold checks (CTR, structuring patterns), sanctions list matching, watchlist lookups, document completeness, jurisdiction tag validation, report generation once a human decision is recorded.</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom:8px">Where human judgment is required</h3>
+      <p style="font-size:13px">STR/SAR filing decisions (especially under MAS's risk-based standard), EDD scope for high-risk clients, PEP risk assessment, jurisdictional conflict resolution. The tool surfaces information and structures the decision; it does not replace the analyst.</p>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 5: Regulatory divergence handled -->
+<div class="slide">
+  <div class="slide-number">5 / 6</div>
+  <div class="accent-bar"></div>
+  <div class="slide-label">Jurisdiction Divergence</div>
+  <h2>The three most consequential divergences — handled</h2>
+
+  <div class="three-col">
+    <div class="card purple">
+      <h3>Suspicious transaction reporting</h3>
+      <p style="margin-bottom:10px"><strong>US:</strong> SAR at $5,000 floor with 30-day window; CTR mandatory at $10,000 — no risk-based override. Highly automatable.</p>
+      <p><strong>Singapore:</strong> STR triggered by "reasonable grounds to suspect" — no minimum amount. Higher analyst judgment requirement. Model output accompanied by mandatory explainability summary.</p>
+    </div>
+    <div class="card teal">
+      <h3>Proliferation financing scope</h3>
+      <p style="margin-bottom:10px"><strong>US:</strong> No equivalent formal AML/CFT obligation of equivalent regulatory weight at present.</p>
+      <p><strong>Singapore:</strong> Formally added to Notice 626 on 1 July 2025. Standalone or integrated PF risk assessment required for all banks. ACIP March 2025 Best Practice Paper provides operational guidance. JurisGuard SG profile updated accordingly.</p>
+    </div>
+    <div class="card amber">
+      <h3>AI model governance</h3>
+      <p style="margin-bottom:10px"><strong>US:</strong> OCC Bulletin 2026-13 provides guidance on model risk management; no GenAI-specific explainability mandate. Institutional discretion on documentation.</p>
+      <p><strong>Singapore:</strong> MAS 2024 AI Model Risk Management paper expects explainability documentation for AML scoring models. JurisGuard auto-generates this documentation for all SG-profile model-based alerts.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+  <p style="font-size: 13px; color: #555; margin-bottom: 0;">These are not exotic edge cases — they are the three regulatory parameters most likely to cause an examination finding for a bank operating in both jurisdictions simultaneously. JurisGuard handles them by design, not by exception.</p>
+</div>
+
+<!-- SLIDE 6: Honest limitations -->
+<div class="slide">
+  <div class="slide-number">6 / 6</div>
+  <div class="accent-bar"></div>
+  <div class="slide-label">Boundaries and Honest Limitations</div>
+  <h2>What the tool does not do — and why</h2>
+
+  <div class="two-col">
+    <div>
+      <div class="card red">
+        <h3>It does not detect money laundering</h3>
+        <p>JurisGuard ensures that transaction monitoring alerts are generated against the correct rules and that resulting reports are correctly filed. The underlying detection — whether a pattern is genuinely suspicious — depends on the monitoring system it sits alongside and on analyst judgment. No single-institution tool can detect typologies that span multiple institutions, because it can only see its own data.</p>
+      </div>
+      <div class="card red" style="margin-top:16px">
+        <h3>It does not resolve jurisdictional conflicts</h3>
+        <p>When US and Singapore law cannot both be satisfied simultaneously — for example, a US subpoena for records that Singapore's data residency obligations prohibit — the tool flags the conflict and routes it to the legal team. It does not pick a jurisdiction. That decision requires legal judgment, not software.</p>
+      </div>
+    </div>
+    <div>
+      <div class="card gray">
+        <h3>What would be added with more time</h3>
+        <p style="margin-bottom:12px"><strong>Real-time FATF grey-list integration:</strong> automatically updating high-risk jurisdiction classification in both rule profiles when FATF updates its list, rather than requiring a manual rule update. Requires a live data feed not available in the current build.</p>
+        <p style="margin-bottom:12px"><strong>Baseline STR/SAR rate monitoring:</strong> using the client bank's own historical filing data to establish expected filing rates by transaction type and customer segment, flagging deviations that may indicate miscalibrated rules. Requires access to historical filing data that was not available in the project scope.</p>
+        <p><strong>COSMIC API integration:</strong> direct API connectivity to the MAS COSMIC platform rather than a manual eligibility flag. Dependent on MAS API access currently not available to non-participating institutions.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top: 24px; padding: 16px 20px; background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px;">
+    <p style="font-size: 13px; color: #555; margin-bottom: 0;"><strong>The boundary choice:</strong> JurisGuard's scope is deliberately narrow — rule parameters, versioning, jurisdiction routing, and audit trail. Institutions that deploy it should expect to integrate it with their existing compliance infrastructure, not to replace it. A tool that claims to do everything tends to do none of it reliably enough for a regulated institution to stake its licence on.</p>
+  </div>
+</div>
+
+</body>
+</html>
